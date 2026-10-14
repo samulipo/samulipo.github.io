@@ -10,6 +10,14 @@ permalink: /publications/
 
 <table class="pubs">
     <tr><td>
+        Reijula, Samuli and Jere Hallikainen <b>Essential tensions: How diversity works in the social and behavioral sciences</b> <a href="https://philsci-archive.pitt.edu/id/eprint/31263/" target="_blank">[PhilSciArchive]</a>
+        <br><span class="keyword">Keywords: <i>Cognitive diversity; Theoretical diversity; Scientific consensus; Scientific discovery; Theory choice</i></span>
+        <details>
+        <summary>Abstract</summary>
+        Science is characterized by what Thomas Kuhn called an essential tension. On the one hand, scientific consensus is typically considered as the most reliable sign of knowledge about the world. On the other hand, disagreement is often useful. Epistemic diversity and dissent are often thought to propel scientific research forward. In this paper we discuss this essential tension between disagreement and consensus. We outline a simple model through which we identify and examine various functions of diversity in scientific opinion and approaches and how they either aid or hinder scientific consensus.
+        </details>
+    </td></tr>
+    <tr><td>
         Koskinen, Inkeri; Kuorikoski, Jaakko; Pesonen, Renne; Reijula Samuli; Rolin, Kristina. <b>Social epistemology of science as theoretical social science</b> <a href="https://philsci-archive.pitt.edu/28782/" target="_blank">[PhilSciArchive]</a>
         <br><span class="keyword">Keywords: <i>Methods in Philosophy of Science; Methods in Social Epistemology; Case Study Methods; Modeling Methods; Naturalistic Approaches to Philosophy of Science</i></span>
         <details>
