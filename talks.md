@@ -6,6 +6,7 @@ permalink: /talks/
 
 # Upcoming talks
 - 2026-11-11 *What happens to the scientific method in AI-augmented science?*,  "Shared Autonomy - Human-Centered Lab Automation" workshop, Saarbrücken
+- 2026-11-05 *Trustworthy science in the age of AI*, University of Helsinki
 - 2026-11-03 *Which result is right? Using metadata to explain conflicting findings*, ReproducibiliTea, University of Helsinki
 - 2026-10-20 *Scientist in the loop - Automation of scientific discovery*, META/e - Eindhoven Metascience centre (online)
 - 2026-10-15 *Social categories in the making: construction or recruitment?*, University of Milan
