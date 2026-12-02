@@ -5,6 +5,7 @@ permalink: /talks/
 ---
 
 # Upcoming talks
+- 2026-12-09 *Is AI Intelligent?* Helsinki Institute for Social Sciences and Humanities, University of Helsinki
 - 2026-11-11 *What happens to the scientific method in AI-augmented science?*,  "Shared Autonomy - Human-Centered Lab Automation" workshop, Saarbrücken
 - 2026-11-05 *Trustworthy science in the age of AI*, University of Helsinki
 - 2026-11-03 *Which result is right? Using metadata to explain conflicting findings*, ReproducibiliTea, University of Helsinki
